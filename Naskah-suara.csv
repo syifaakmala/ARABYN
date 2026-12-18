@@ -1,0 +1,125 @@
+﻿ID,Isi,Bahasa
+halo,"Hai! Aku Piko. Yuk, cari enam kristal ajaib bersamaku!",Indonesia
+welcome,"Hore! Kamu datang! Pilih petualanganmu, yuk!",Indonesia
+join,"Pilih kelasmu, lalu buat nama dan PIN, ya!",Indonesia
+pin,"Ketuk empat angka rahasiamu!",Indonesia
+avatar,"Kamu mau jadi siapa hari ini?",Indonesia
+pass1,"Yeeay! Kamu hebat!",Indonesia
+pass2,"Masyaallah! Pintar sekali!",Indonesia
+pass3,"Hore, benar!",Indonesia
+pass4,"Wah! Keren sekali!",Indonesia
+try1,"Hampir! Coba sekali lagi, yuk!",Indonesia
+try2,"Ups! Piko bantu, ya!",Indonesia
+try3,"Dengar lagi, yuk. Kamu pasti bisa!",Indonesia
+win,"Hore! Misi selesai! Tos dulu, yuk!",Indonesia
+crystal,"Wah! Kristalnya ketemu! Terima kasih, Sahabat Piko!",Indonesia
+next,"Siap? Yuk, kita mulai!",Indonesia
+end,"Enam kristal sudah lengkap! Negeri kita kembali ceria!",Indonesia
+listen,"Dengarkan dan pilih gambarnya!",Indonesia
+read,"Mana tulisan yang cocok?",Indonesia
+spell,"Susun dari kanan, ya!",Indonesia
+memory,"Cari gambar dan kata yang cocok!",Indonesia
+trace,"Yuk, tebalkan hurufnya!",Indonesia
+fruit,"Tangkap buah pesanan Nadia!",Indonesia
+pop,"Pecahkan balon yang tepat!",Indonesia
+paint,"Pilih warna yang sesuai!",Indonesia
+path,"Bantu Piko mengantar surat!",Indonesia
+dialog,"Apa balasannya?",Indonesia
+tool,"Apa alatnya?",Indonesia
+cerita0,"Sapa Ahmad dan Nadia agar gerbang madrasah terbuka!",Indonesia
+kata0_0,"أَنَا",Arab
+kata0_1,"اِسْمِي",Arab
+kata0_2,"تِلْمِيذٌ",Arab
+kata0_3,"تِلْمِيذَةٌ",Arab
+kata0_4,"مُدَرِّسٌ",Arab
+cerita1,"Foto keluarga Luqman tertiup angin. Ayo, kembalikan ke album!",Indonesia
+kata1_0,"أَبٌ",Arab
+kata1_1,"أُمٌّ",Arab
+kata1_2,"أَخٌ",Arab
+kata1_3,"أُخْتٌ",Arab
+kata1_4,"جَدٌّ",Arab
+kata1_5,"جَدَّةٌ",Arab
+kata1_6,"أُسْرَةٌ",Arab
+cerita2,"Pentas segera dimulai. Bantu teman menemukan alat untuk hobinya!",Indonesia
+kata2_0,"هِوَايَةٌ",Arab
+kata2_1,"قِرَاءَةٌ",Arab
+kata2_2,"غِنَاءٌ",Arab
+kata2_3,"رَسْمٌ",Arab
+kata2_4,"رَقْصٌ",Arab
+kata2_5,"رِيَاضَةٌ",Arab
+kata2_6,"كُرَةٌ",Arab
+kata2_7,"سِبَاحَةٌ",Arab
+kata2_8,"جَرْيٌ",Arab
+cerita3,"Ada surat untuk rumah nomor sembilan. Mari cari jalannya!",Indonesia
+kata3_0,"بَيْتٌ",Arab
+kata3_1,"بَابٌ",Arab
+kata3_2,"نَافِذَةٌ",Arab
+kata3_3,"رَقْمٌ",Arab
+kata3_4,"شَارِعٌ",Arab
+kata3_5,"مِصْبَاحٌ",Arab
+kata3_6,"غُرْفَةُ نَوْمٍ",Arab
+kata3_7,"مَطْبَخٌ",Arab
+kata3_8,"حَمَّامٌ",Arab
+kata3_9,"وَاحِدٌ",Arab
+kata3_10,"اِثْنَانِ",Arab
+kata3_11,"ثَلَاثَةٌ",Arab
+kata3_12,"أَرْبَعَةٌ",Arab
+kata3_13,"خَمْسَةٌ",Arab
+kata3_14,"سِتَّةٌ",Arab
+kata3_15,"سَبْعَةٌ",Arab
+kata3_16,"ثَمَانِيَةٌ",Arab
+kata3_17,"تِسْعَةٌ",Arab
+kata3_18,"عَشَرَةٌ",Arab
+cerita4,"Nadia membuka kios. Siapkan pesanan dan isi keranjang buah!",Indonesia
+kata4_0,"فَوَاكِهُ",Arab
+kata4_1,"تُفَّاحٌ",Arab
+kata4_2,"مَوْزٌ",Arab
+kata4_3,"عِنَبٌ",Arab
+kata4_4,"أَنَانَاسٌ",Arab
+kata4_5,"بِطِّيخٌ",Arab
+kata4_6,"بُرْتُقَالٌ",Arab
+kata4_7,"جَوَافَةٌ",Arab
+kata4_8,"فَرَاوِلَةٌ",Arab
+cerita5,"Kuas ajaib Piko kehilangan warnanya. Ayo, lukis kembali pelangi!",Indonesia
+kata5_0,"أَحْمَرُ",Arab
+kata5_1,"أَبْيَضُ",Arab
+kata5_2,"أَخْضَرُ",Arab
+kata5_3,"أَزْرَقُ",Arab
+kata5_4,"أَسْوَدُ",Arab
+kata5_5,"أَصْفَرُ",Arab
+kata5_6,"رَمَادِيٌّ",Arab
+kata5_7,"بُنِّيٌّ",Arab
+kata5_8,"وَرْدِيٌّ",Arab
+kata5_9,"كِتَابٌ",Arab
+kata5_10,"قَلَمٌ",Arab
+kata5_11,"كُرْسِيٌّ",Arab
+kata5_12,"ثَوْبٌ",Arab
+kata5_13,"وَرَقٌ",Arab
+tanya0,"السَّلَامُ عَلَيْكُمْ",Arab
+jawab0,"وَعَلَيْكُمُ السَّلَامُ",Arab
+tanya1,"مَا اسْمُكَ؟",Arab
+jawab1,"اِسْمِي أَحْمَدُ",Arab
+tanya2,"مَا اسْمُكِ؟",Arab
+jawab2,"اِسْمِي نَادِيَةُ",Arab
+tanya3,"كَيْفَ الْحَالُ؟",Arab
+jawab3,"بِخَيْرٍ، الْحَمْدُ لِلّٰهِ",Arab
+keluarga0,"هَذَا أَبِي",Arab
+keluarga1,"هَذِهِ أُمِّي",Arab
+keluarga2,"هَذَا أَخِي",Arab
+keluarga3,"هَذِهِ أُخْتِي",Arab
+keluarga4,"هَذَا جَدِّي",Arab
+keluarga5,"هَذِهِ جَدَّتِي",Arab
+huruf1571,"أ",Arab
+huruf1576,"ب",Arab
+huruf1605,"م",Arab
+huruf1601,"ف",Arab
+huruf1606,"ن",Arab
+huruf1604,"ل",Arab
+huruf1580,"ج",Arab
+huruf1585,"ر",Arab
+huruf1587,"س",Arab
+huruf1583,"د",Arab
+huruf1591,"ط",Arab
+huruf1603,"ك",Arab
+huruf1607,"ه",Arab
+huruf1610,"ي",Arab
